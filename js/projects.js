@@ -1,5 +1,117 @@
 const projects = [
     {
+        "title": "Argus: AI Security & Governance Control Plane",
+        "description": "Proof of concept built at Lostar that monitors corporate AI usage, flags risks with explainable rules and maps findings to OWASP LLM Top 10, NIST AI RMF and ISO/IEC 42001. FastAPI, PostgreSQL, Redis and Docker backend with a Next.js dashboard and 400+ tests in CI. Click for the demo video.",
+        "date": "2026",
+        "authors": "S M Dedar Alam",
+        "url": "https://drive.google.com/file/d/1z6vevxJvN8iQCuMIhMY2CtQDus8PYahh/view?usp=sharing",
+        "github": "#"
+    },
+    {
+        "title": "AquaLock SIS: 1st Place, CyberMACS \"Defend What Matters\" Hackathon",
+        "description": "Team PUREIT's winning entry, also Best in Track A (Resilience Under Attack). A simulated water-treatment dosing plant with an independent safety instrumented system that blocks a replay of the 2021 Oldsmar lye-dosing attack. Python and FastAPI, with attack scripts to test it.",
+        "date": "2026 · Team project",
+        "authors": "Team PUREIT",
+        "url": "#",
+        "github": "#"
+    },
+    {
+        "title": "Layered Defenses for LLM Applications (Research Testbed)",
+        "description": "Reproducible testbed for my IACyC 2026 paper. It puts a deliberately vulnerable LLM support agent behind WAFs and LLM guardrails and measures which layers stop semantic attacks such as prompt injection. Python, FastAPI, Docker and pytest.",
+        "date": "2026 · Research",
+        "authors": "S M Dedar Alam, Quazi Fariha Tasnim, Mahdi Mohammad Shibli",
+        "url": "#",
+        "github": "#"
+    },
+    {
+        "title": "Fastango: Modular FastAPI Backend Template",
+        "description": "Django-inspired FastAPI template where each feature is a self-contained module that mounts itself. Async SQLAlchemy 2.0, Alembic, Pydantic v2, JWT auth with default-deny private routes, Redis rate limiting, request IDs and health probes. Docker, GitHub Actions, ruff, mypy and pytest.",
+        "date": "2026",
+        "authors": "S M Dedar Alam",
+        "url": "#",
+        "github": "https://github.com/TheTechFolk/fastango"
+    },
+    {
+        "title": "Guardian: Scam Protection Voice Assistant (Hackathon)",
+        "description": "Voice assistant that helps an older person check whether a link, message or caller is genuine, and can ask the family on Telegram. FastAPI MCP server, sandboxed headless Chromium behind an SSRF guard, and rule-based scam red flags. Built by a team in two days.",
+        "date": "2026 · Team project",
+        "authors": "Team project",
+        "url": "#",
+        "github": "https://github.com/Amaanrais/guardian-alexa"
+    },
+    {
+        "title": "Recall: Long-Chat Memory Retrieval (RxAI Hackathon)",
+        "description": "Hackathon entry that finds the answer in months of chat history, cites the source conversations and abstains when the evidence is not there. Python standard library with a Streamlit demo.",
+        "date": "2026 · Team project",
+        "authors": "Team Null Pointer",
+        "url": "#",
+        "github": "#"
+    },
+    {
+        "title": "MedParser",
+        "description": "Stateless FastAPI service that turns a lab report (PDF or image) into typed JSON: report metadata plus every test result with its unit, reference range and an abnormal flag. Uses Google Gemini with a strict Pydantic schema. Deployed on Vercel.",
+        "date": "2026",
+        "authors": "S M Dedar Alam",
+        "url": "#",
+        "github": "https://github.com/devded/medparser"
+    },
+    {
+        "title": "MedTracker",
+        "description": "Lab-report and biomarker dashboard built on MedParser. Upload a report and follow each biomarker over time against its reference range. Next.js, TypeScript, Firestore and Recharts.",
+        "date": "2026",
+        "authors": "S M Dedar Alam",
+        "url": "#",
+        "github": "https://github.com/devded/meditracker-dashboard"
+    },
+    {
+        "title": "Monolog",
+        "description": "Offline-first desktop note app that syncs to Notion. Notes are saved locally first and pushed to a Notion database as real pages, and edits made in Notion come back on the next sync. Tauri 2 with a Rust backend, React and TypeScript, with releases for Linux, macOS and Windows.",
+        "date": "2026",
+        "authors": "S M Dedar Alam",
+        "url": "#",
+        "github": "https://github.com/devded/NotionNote"
+    },
+    {
+        "title": "Notionance",
+        "description": "Expense tracker that uses your own Notion workspace as its database. The integration token stays in an httpOnly cookie and every call goes through server-side routes. Next.js and TypeScript.",
+        "date": "2026",
+        "authors": "S M Dedar Alam",
+        "url": "#",
+        "github": "https://github.com/devded/notionance"
+    },
+    {
+        "title": "LimitLens",
+        "description": "Shows Claude Code and Antigravity CLI usage limits and reset times in the Ubuntu/GNOME top bar. Python collector with no dependencies plus a GNOME Shell extension.",
+        "date": "2026",
+        "authors": "S M Dedar Alam",
+        "url": "#",
+        "github": "https://github.com/devded/LimitLens"
+    },
+    {
+        "title": "Dev Notebook",
+        "description": "About 250 pages of backend interview cheatsheets and framework tutorials, organised by language and framework. VitePress on GitHub Pages.",
+        "date": "2026",
+        "authors": "S M Dedar Alam",
+        "url": "#",
+        "github": "https://github.com/devded/dev-notebook"
+    },
+    {
+        "title": "CVE Monitor & Alert Bot",
+        "description": "FastAPI bot that polls the NVD for new CVEs, matches them against a team's dependency versions and sends tiered Slack alerts with CVSS scores and links to public proof-of-concept repos.",
+        "date": "2026 · Security tool",
+        "authors": "S M Dedar Alam",
+        "url": "#",
+        "github": "#"
+    },
+    {
+        "title": "HTTP Tracker Plus",
+        "description": "Chromium extension on the Chrome Web Store for capturing and analysing HTTP/HTTPS traffic, with request inspection, header modification and advanced filtering.",
+        "date": "Security tool",
+        "authors": "S M Dedar Alam",
+        "url": "#",
+        "github": "#"
+    },
+    {
         "title": "eCommerce Price Compare",
         "description": "A real-world application that compares prices for a specific product across various eCommerce platforms in Bangladesh, helping users find the best deals.",
         "date": "2023",
